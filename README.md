@@ -1,3 +1,10 @@
+![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-Deep%20Learning-orange.svg)
+![CNN](https://img.shields.io/badge/Model-CNN-purple.svg)
+![Medical AI](https://img.shields.io/badge/Domain-Medical%20AI-red.svg)
+![Accuracy](https://img.shields.io/badge/Accuracy-97%25-brightgreen.svg)
+![License](https://img.shields.io/badge/License-Academic-lightgrey.svg)
+
 # 🧠 Brain Tumor Classification from MRI Images using Deep CNN
 
 A deep learning–based medical imaging system that classifies **brain MRI scans** into **four tumor categories** using a **Convolutional Neural Network (CNN)**.  
@@ -30,32 +37,13 @@ Developed as a **Final Year B.Tech Project (2026)** at **Haldia Institute of Tec
   - Per-class accuracy  
 
 ---
-
 ## 🗂 Dataset
 
-**Kaggle Brain Tumor MRI Dataset**
+**Kaggle Brain Tumor MRI Dataset**  
+🔗 https://www.kaggle.com/datasets/masoudnickparvar/brain-tumor-mri-dataset
 
 ### Folder Structure
-Brain Tumor/
-│
-├── Training/
-│ ├── glioma/
-│ ├── meningioma/
-│ ├── pituitary/
-│ └── notumor/
-│
-|── Testing/
-|   ├── glioma/
-|   ├── meningioma/
-|   ├── pituitary/
-|   └── notumor/
-|
-|── Outputs/
-|
-|── brain-tumor.ipynb
-|
-|── requirments.txt
-
+![Folder Structure](FolderStructure.png)
 
 ### Dataset Properties
 
@@ -70,85 +58,39 @@ Brain Tumor/
 
 ## 🖼 Sample Dataset
 
-![Dataset Distribution](Train_Test Img.png)
-
----
-
-## 🔄 Preprocessing
-
-- Resize to **256×256**
-- Normalize pixel values
-- Data Augmentation:
-  - Rotation
-  - Zoom
-  - Width & height shift
-  - Horizontal flip
-- One-hot encoded labels
-
----
-
-## 🧠 CNN Architecture
-
-The deep CNN model contains:
-- Convolution + ReLU layers
-- MaxPooling
-- Dropout
-- Dense layers
-- Softmax output (4 classes)
-
-**Training setup**
-- Optimizer: **Adam**
-- Loss: **Categorical Crossentropy**
-- Batch size: **32**
-- Epochs: **40**
+![Dataset Distribution](Outputs/Train_Test%20Img.png)
 
 ---
 
 ## 📈 Model Training Performance
 
 ### Accuracy Curve
-![Accuracy](Accuracy Curve.png)
+![Accuracy](Outputs/Accuracy%20Curve.png)
 
 ### Loss Curve
-![Loss](Loss Curve.png)
+![Loss](Outputs/Loss%20Curve.png)
 
 Training accuracy reached **~99%** while validation accuracy stabilized around **96–97%**, indicating excellent generalization.
 
 ---
 
 ## 📊 Confusion Matrix
-
-![Confusion Matrix](Confusion Matrix.png)
-
+![Confusion Matrix](Outputs/Confusion%20Matrix.png)
 
 ---
 
 ## 🧮 Per-Class Accuracy
-
-![Per Class Accuracy](Per Class Accuracy.png)
+![Per Class Accuracy](Outputs/Per%20Class%20Accuracy.png)
 
 ---
 
 ## 📉 ROC Curve
-
-![ROC Curve](ROC Curve.png)
-
-
----
-
-## 🛠 Tech Stack
-
-- Python  
-- TensorFlow / Keras  
-- NumPy  
-- OpenCV  
-- Matplotlib  
-- Scikit-learn  
+![ROC Curve](Outputs/ROC%20Curve.png)
 
 ---
 
 ## 🚀 How to Run
 
-1. Install libraries:
 ```bash
-pip install tensorflow numpy matplotlib scikit-learn opencv-python
+pip install -r requirements.txt
+jupyter notebook brain-tumor.ipynb
